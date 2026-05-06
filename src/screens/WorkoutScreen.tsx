@@ -28,7 +28,7 @@ import {WorkoutCard} from '../components/WorkoutCard';
 import {useAppDispatch, useAppSelector} from '../store/hooks';
 import {completeWorkout, selectWorkout} from '../store/workoutSlice';
 
-export function HomeScreen(): React.JSX.Element {
+export function WorkoutScreen(): React.JSX.Element {
   const dispatch = useAppDispatch();
   const {selectedWorkoutId, weeklyGoal, workouts} = useAppSelector(
     state => state.workout,
@@ -63,7 +63,7 @@ export function HomeScreen(): React.JSX.Element {
                   Today
                 </Text>
                 <Heading color="$ink" size="2xl">
-                  __DISPLAY_NAME__
+                  Personal Workout
                 </Heading>
               </VStack>
               <Button

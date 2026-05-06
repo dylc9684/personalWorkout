@@ -9,7 +9,9 @@ const args = process.argv.slice(2);
 const flags = {};
 for (let i = 0; i < args.length; i += 1) {
   const arg = args[i];
-  if (!arg.startsWith('--')) {continue;}
+  if (!arg.startsWith('--')) {
+    continue;
+  }
   const key = arg.slice(2);
   const value = args[i + 1] && !args[i + 1].startsWith('--') ? args[++i] : true;
   flags[key] = value;
@@ -91,8 +93,9 @@ const replacements = new Map([
 
 function render(input) {
   let next = input;
-  for (const [token, value] of replacements)
-    {next = next.split(token).join(value);}
+  for (const [token, value] of replacements) {
+    next = next.split(token).join(value);
+  }
   return next;
 }
 
@@ -102,7 +105,9 @@ function ensureDir(p) {
 
 function copyDir(src, rel = '') {
   for (const entry of fs.readdirSync(src, {withFileTypes: true})) {
-    if (entry.name === 'TEMPLATE.md') {continue;}
+    if (entry.name === 'TEMPLATE.md') {
+      continue;
+    }
     const srcPath = path.join(src, entry.name);
     const relPath = path.join(rel, entry.name);
     const renderedRel = render(relPath);

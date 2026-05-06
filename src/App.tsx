@@ -4,7 +4,7 @@ import {Provider} from 'react-redux';
 import {SafeAreaProvider} from 'react-native-safe-area-context';
 import {GluestackUIProvider} from '@gluestack-ui/themed';
 
-import {HomeScreen} from './screens/HomeScreen';
+import {MainTabs} from './navigation/MainTabs';
 import {store} from './store';
 import {theme} from './theme';
 
@@ -14,7 +14,7 @@ export default function App(): React.JSX.Element {
       <GluestackUIProvider config={theme}>
         <SafeAreaProvider>
           <StatusBar barStyle="dark-content" backgroundColor="#F6F3EE" />
-          <HomeScreen />
+          <MainTabs />
         </SafeAreaProvider>
       </GluestackUIProvider>
     </Provider>
