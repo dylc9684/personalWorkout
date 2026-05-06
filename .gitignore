@@ -1,0 +1,13 @@
+node_modules/
+Pods/
+build/
+DerivedData/
+.gradle/
+.idea/
+.vscode/
+*.log
+android/app/build/
+ios/build/
+ios/Pods/
+vendor/bundle/
+.bundle/
