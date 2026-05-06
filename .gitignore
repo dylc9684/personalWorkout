@@ -12,3 +12,4 @@ ios/Pods/
 vendor/bundle/
 .bundle/
 .DS_Store
+android/local.properties
