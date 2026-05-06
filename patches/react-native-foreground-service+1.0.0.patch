@@ -1,0 +1,9 @@
+diff --git a/node_modules/react-native-foreground-service/android/src/main/res/drawable/redbox_top_border_background.xml b/node_modules/react-native-foreground-service/android/src/main/res/drawable/redbox_top_border_background.xml
+new file mode 100644
+index 0000000..b1977c3
+--- /dev/null
++++ b/node_modules/react-native-foreground-service/android/src/main/res/drawable/redbox_top_border_background.xml
+@@ -0,0 +1,3 @@
++<shape xmlns:android="http://schemas.android.com/apk/res/android">
++    <solid android:color="@android:color/transparent" />
++</shape>

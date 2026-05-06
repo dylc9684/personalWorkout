@@ -1,9 +1,11 @@
 import {configureStore} from '@reduxjs/toolkit';
 
+import recordingReducer from './recordingSlice';
 import workoutReducer from './workoutSlice';
 
 export const store = configureStore({
   reducer: {
+    recording: recordingReducer,
     workout: workoutReducer,
   },
 });

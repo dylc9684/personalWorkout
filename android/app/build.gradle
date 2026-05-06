@@ -57,3 +57,5 @@ dependencies {
         implementation jscFlavor
     }
 }
+
+apply from: "../../node_modules/react-native-background-geolocation/android/app.gradle"

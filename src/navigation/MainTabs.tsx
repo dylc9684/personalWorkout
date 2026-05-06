@@ -1,13 +1,14 @@
 import React, {useMemo, useState} from 'react';
 import {Pressable} from 'react-native';
 import {Box, HStack, Text, VStack} from '@gluestack-ui/themed';
-import {Activity, Dumbbell, User} from 'lucide-react-native';
+import {Activity, Dumbbell, MapPinned, User} from 'lucide-react-native';
 
 import {ActivitiesScreen} from '../screens/ActivitiesScreen';
 import {ProfileScreen} from '../screens/ProfileScreen';
+import {RecordScreen} from '../screens/RecordScreen';
 import {WorkoutScreen} from '../screens/WorkoutScreen';
 
-type TabId = 'workout' | 'activities' | 'profile';
+type TabId = 'workout' | 'record' | 'activities' | 'profile';
 
 type TabItem = {
   id: TabId;
@@ -17,6 +18,7 @@ type TabItem = {
 
 const tabs: TabItem[] = [
   {id: 'workout', label: 'Workout', icon: Dumbbell},
+  {id: 'record', label: 'Record', icon: MapPinned},
   {id: 'activities', label: 'Activities', icon: Activity},
   {id: 'profile', label: 'Profile', icon: User},
 ];
@@ -25,6 +27,9 @@ export function MainTabs(): React.JSX.Element {
   const [activeTab, setActiveTab] = useState<TabId>('workout');
 
   const ActiveScreen = useMemo(() => {
+    if (activeTab === 'record') {
+      return RecordScreen;
+    }
     if (activeTab === 'activities') {
       return ActivitiesScreen;
     }
