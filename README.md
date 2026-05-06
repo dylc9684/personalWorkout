@@ -63,6 +63,28 @@ npm run pods
 npm run ios
 ```
 
+## Project Template
+
+Create a new project from this app skeleton with the local template generator:
+
+```sh
+npm run create:project -- --name FitTrack --display "Fit Track" --package fit-track --bundle com.example.fittrack --out ../FitTrack
+```
+
+The generator renders placeholders for the native app name, display name, npm package name, Android application ID, Android source package path, iOS project, and CocoaPods target names.
+
+After creating a project:
+
+```sh
+cd ../FitTrack
+npm install
+make bundle-install
+make pods
+make start
+```
+
+Template files live in `templates/bare-rn-workout`; the generator lives at `scripts/create-project-from-template.js`.
+
 ## Makefile
 
 Common project tasks are wrapped in Make targets:

@@ -1,0 +1,7 @@
+node_modules/
+ios/Pods/
+ios/build/
+vendor/bundle/
+android/app/build/
+DerivedData/
+build/
