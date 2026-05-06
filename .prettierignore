@@ -5,3 +5,4 @@ vendor/bundle/
 android/app/build/
 DerivedData/
 build/
+android/app/.cxx/

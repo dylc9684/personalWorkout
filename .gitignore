@@ -6,10 +6,26 @@ DerivedData/
 .idea/
 .vscode/
 *.log
-android/app/build/
-ios/build/
-ios/Pods/
 vendor/bundle/
 .bundle/
 .DS_Store
 android/local.properties
+# Android build artifacts
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+android/app/intermediates/
+android/app/outputs/
+android/app/tmp/
+
+# iOS build artifacts
+ios/build/
+ios/Pods/
+ios/DerivedData/
+ios/*.xcworkspace/
+ios/**/*.xcworkspace/
+ios/*.xcuserdata/
+ios/**/*.xcuserstate
+ios/**/*.xcuserdata/
+ios/**/xcshareddata/WorkspaceSettings.xcsettings
